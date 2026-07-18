@@ -1,0 +1,95 @@
+:root {
+  --primary-color: #6366f1;
+  --primary-glow: rgba(99, 102, 241, 0.15);
+  --font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --transition-smooth: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  --border-radius-sm: 8px;
+  --border-radius-md: 16px;
+  --border-radius-lg: 24px;
+  --border-radius-full: 9999px;
+
+  // Light Theme Variables
+  --bg-color: #f8fafc;
+  --surface-color: rgba(255, 255, 255, 0.7);
+  --surface-solid: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --border-color: rgba(15, 23, 42, 0.08);
+  --glass-blur: blur(20px);
+  --shadow-premium: 0 10px 30px -10px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  transition: var(--transition-smooth);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// Global Dark Theme
+body.theme-dark {
+  --bg-color: #0f172a;
+  --surface-color: rgba(30, 41, 59, 0.7);
+  --surface-solid: #1e293b;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --border-color: rgba(248, 250, 252, 0.08);
+  --shadow-premium: 0 20px 40px -15px rgba(0, 0, 0, 0.3);
+}
+
+// Global AMOLED Theme
+body.theme-amoled {
+  --bg-color: #000000;
+  --surface-color: rgba(18, 18, 18, 0.7);
+  --surface-solid: #121212;
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0a0;
+  --border-color: rgba(255, 255, 255, 0.12);
+  --shadow-premium: none;
+}
+
+// Global Sepia Theme
+body.theme-sepia {
+  --bg-color: #f4ecd8;
+  --surface-color: rgba(24cfd8, 244, 236, 0.7);
+  --surface-solid: #efe6cf;
+  --text-primary: #433422;
+  --text-secondary: #705c47;
+  --border-color: rgba(67, 52, 34, 0.08);
+  --shadow-premium: 0 10px 30px -10px rgba(67, 52, 34, 0.05);
+}
+
+// Utility Styles for Glassmorphism
+.glass-panel {
+  background: var(--surface-color);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-premium);
+}
+
+.gradient-card-purple {
+  background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+  color: #ffffff;
+}
+
+.gradient-card-blue {
+  background: linear-gradient(135deg, #3b82f6 0%, #06b6d4 100%);
+  color: #ffffff;
+}
+
+.gradient-card-sunset {
+  background: linear-gradient(135deg, #f97316 0%, #ec4899 100%);
+  color: #ffffff;
+}
+
+// Responsive spacing
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 16px;
+  padding-bottom: 100px; // Spacing for bottom nav
+}
